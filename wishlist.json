@@ -1,0 +1,215 @@
+{
+  "updatedAt": "2026-12-08",
+  "items": [
+    {
+      "id": "ozon-3370500111",
+      "shop": "ozon",
+      "url": "https://www.ozon.ru/product/sumka-3370500111/",
+      "title": "Сумка",
+      "variant": "розовый",
+      "price": 783,
+      "oldPrice": 2440,
+      "currency": "RUB",
+      "image": "images/ozon-3370500111.webp"
+    },
+    {
+      "id": "ozon-1588605051",
+      "shop": "ozon",
+      "url": "https://www.ozon.ru/product/tsukaty-iz-sosnovyh-shishek-300g-1588605051/",
+      "title": "Цукаты из сосновых шишек 300г",
+      "brand": "Твоя Тайга",
+      "price": 927,
+      "currency": "RUB",
+      "image": "images/ozon-1588605051.webp"
+    },
+    {
+      "id": "ozon-6082026288",
+      "shop": "ozon",
+      "url": "https://www.ozon.ru/product/sharf-kosynka-burberry-6082026288/",
+      "title": "Шарф косынка Burberry",
+      "brand": "Burberry",
+      "variant": "пыльная роза",
+      "price": 857,
+      "oldPrice": 9203,
+      "currency": "RUB",
+      "image": "images/ozon-6082026288.webp"
+    },
+    {
+      "id": "wb-219403880",
+      "shop": "wb",
+      "url": "https://www.wildberries.ru/catalog/219403880/detail.aspx",
+      "title": "Свитер на молнии вязаный с меховым капюшоном",
+      "brand": "Kalliiopa",
+      "currency": "RUB",
+      "image": "images/wb-219403880.webp",
+      "inStock": false
+    },
+    {
+      "id": "wb-608824547",
+      "shop": "wb",
+      "url": "https://www.wildberries.ru/catalog/608824547/detail.aspx?size=827902127",
+      "title": "Боди утягивающее корсет вечернее корректирующее",
+      "brand": "I.RE.KO",
+      "variant": "размер 4XL",
+      "price": 1812,
+      "oldPrice": 4933,
+      "priceNote": "с WB Кошельком",
+      "currency": "RUB",
+      "image": "images/wb-608824547.webp"
+    },
+    {
+      "id": "wb-1319256744",
+      "shop": "wb",
+      "url": "https://www.wildberries.ru/catalog/1319256744/detail.aspx",
+      "title": "Пижама вискоза с топом и брюками",
+      "brand": "ТВОЕ",
+      "variant": "чёрный",
+      "price": 1356,
+      "oldPrice": 3999,
+      "priceNote": "с WB Кошельком",
+      "currency": "RUB",
+      "image": "images/wb-1319256744.webp"
+    },
+    {
+      "id": "ym-5204586147",
+      "shop": "ym",
+      "url": "https://market.yandex.ru/card/kartina-po-nomeram-na-kholste-s-podramnikom-kotyata-40kh50-koty/5204586147",
+      "title": "Картина по номерам на холсте с подрамником «Котята» 40х50, коты",
+      "brand": "МАГИЯ ЦИФР",
+      "price": 971,
+      "currency": "RUB",
+      "image": "images/ym-5204586147.webp"
+    },
+    {
+      "id": "ym-103255294748",
+      "shop": "ym",
+      "url": "https://market.yandex.ru/card/kholsty-na-magnite-ya-khudozhnik-75-sm-100-khlopok-4-shtuki-2451292484/103255294748",
+      "title": "Холсты на магните Я-Художник, 7,5 см, 100% хлопок, 4 штуки",
+      "brand": "Я-Художник",
+      "variant": "белый сердце",
+      "price": 238,
+      "currency": "RUB",
+      "image": "images/ym-103255294748.webp"
+    },
+    {
+      "id": "ym-103819338305",
+      "shop": "ym",
+      "url": "https://market.yandex.ru/card/shokoladnyye-shariki-kitkat-ball-khrustyashchiye-v-belom-shokolade-140g/103819338305",
+      "title": "Шоколадные шарики KitKat Ball Хрустящие в белом шоколаде, 140г",
+      "brand": "KitKat",
+      "price": 950,
+      "currency": "RUB",
+      "image": "images/ym-103819338305.webp"
+    },
+    {
+      "id": "ym-238907881041203200",
+      "shop": "ym",
+      "url": "https://market.yandex.ru/card/steklyannaya-pivnaya-chashka-sanrio-hello-kitty450-ml/238907881041203200",
+      "title": "Стеклянная пивная чашка Sanrio Hello Kitty,450 мл",
+      "price": 654,
+      "currency": "RUB",
+      "image": "images/ym-238907881041203200.webp"
+    },
+    {
+      "id": "ym-5146927171",
+      "shop": "ym",
+      "url": "https://market.yandex.ru/card/khudi-oversayz-seraya-y2k/5146927171",
+      "title": "Худи с капюшоном оверсайз толстовка с принтом без начеса, 1 шт.",
+      "brand": "Bloom Century",
+      "variant": "серый",
+      "price": 2553,
+      "currency": "RUB",
+      "image": "images/ym-5146927171.webp"
+    },
+    {
+      "id": "ym-102291223043",
+      "shop": "ym",
+      "url": "https://market.yandex.ru/card/nabor-dlya-vyshivaniya-krestom-riolis-vyshivka-krestikom-in-i-yan-3030-sm-2150/102291223043",
+      "title": "Набор для вышивания крестом Риолис, вышивка крестиком «Инь и Ян», 30*30 см, 2150",
+      "brand": "Риолис",
+      "price": 662,
+      "currency": "RUB",
+      "image": "images/ym-102291223043.webp"
+    },
+    {
+      "id": "wb-556759278",
+      "shop": "wb",
+      "url": "https://www.wildberries.ru/catalog/556759278/detail.aspx",
+      "title": "Сумка кросс-боди кожаная на плечо сердце",
+      "brand": "LESS",
+      "variant": "бордовый",
+      "price": 5324,
+      "priceNote": "с WB Кошельком",
+      "currency": "RUB",
+      "image": "images/wb-556759278.webp"
+    },
+    {
+      "id": "wb-220421975",
+      "shop": "wb",
+      "url": "https://www.wildberries.ru/catalog/220421975/detail.aspx",
+      "title": "Сумка кросс-боди кожаная на плечо сердце",
+      "brand": "LESS",
+      "variant": "чёрный",
+      "price": 3726,
+      "priceNote": "с WB Кошельком",
+      "currency": "RUB",
+      "image": "images/wb-220421975.webp"
+    },
+    {
+      "id": "wb-70596195",
+      "shop": "wb",
+      "url": "https://www.wildberries.ru/catalog/70596195/detail.aspx",
+      "title": "Сумка кросс-боди натуральная кожа на плечо",
+      "brand": "LESS",
+      "variant": "розовый",
+      "price": 4787,
+      "priceNote": "с WB Кошельком",
+      "currency": "RUB",
+      "image": "images/wb-70596195.webp"
+    },
+    {
+      "id": "ym-5056956633",
+      "shop": "ym",
+      "url": "https://market.yandex.ru/card/sumka-guess-dlya-zhenshchin-hwbg9899060ltant-razmer-tu-svetlo-korichnevyy/5056956633",
+      "title": "Сумка",
+      "brand": "GUESS",
+      "variant": "светло-коричневый",
+      "price": 9851,
+      "currency": "RUB",
+      "image": "images/ym-5056956633.webp"
+    },
+    {
+      "id": "ym-4335899175",
+      "shop": "ym",
+      "url": "https://market.yandex.ru/card/hwzg9672250/4335899175",
+      "title": "Сумка тоут",
+      "brand": "GUESS",
+      "variant": "чёрный",
+      "price": 19156,
+      "currency": "RUB",
+      "image": "images/ym-4335899175.webp"
+    },
+    {
+      "id": "ym-4335895625",
+      "shop": "ym",
+      "url": "https://market.yandex.ru/card/-hwsg6974140/4335895625",
+      "title": "Сумка кросс-боди",
+      "brand": "GUESS",
+      "variant": "бежевый",
+      "price": 15889,
+      "currency": "RUB",
+      "image": "images/ym-4335895625.webp"
+    },
+    {
+      "id": "ym-4335709236",
+      "shop": "ym",
+      "url": "https://market.yandex.ru/card/hwbg9672250/4335709236",
+      "title": "Сумка тоут",
+      "brand": "GUESS",
+      "variant": "бежевый / розовый / коричневый",
+      "price": 20245,
+      "currency": "RUB",
+      "image": "images/ym-4335709236.webp"
+    }
+  ]
+}
